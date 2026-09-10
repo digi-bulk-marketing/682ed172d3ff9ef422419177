@@ -1,9 +1,14 @@
 # WhatsBridge
 
-- Rebranding ID: 682ed172d3ff9ef422419177
-- User ID: 6808a9cf3321ba02f94b2752
-- App name: WhatsBridge
-- Product name: Button Sender
+WhatsBridge by Quick V Tech.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/d1dbf6f3-ed6a-4e91-8c3c-5863f6f66fbf.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/d1dbf6f3-ed6a-4e91-8c3c-5863f6f66fbf.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/682ed172d3ff9ef422419177/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **WhatsBridge** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/682ed172d3ff9ef422419177/releases/latest) and reinstall.
